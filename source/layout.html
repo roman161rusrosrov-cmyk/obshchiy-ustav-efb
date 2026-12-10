@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>@@TITLE@@</title>
+  <link rel="icon" href="./assets/bennu.png">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./theme.js"></script>
+  <script src="./reader.js" defer></script>
+</head>
+<body>
+@@SYMBOLS@@
+<a class="skip" href="#reader">К тексту устава</a>
+<aside id="sidebar" aria-label="Оглавление устава">
+  <a class="brand" href="#title"><img src="./assets/bennu.png" width="48" height="48" alt=""><span><b>E.F.B.</b><small>Expeditionary Force “Bennu”</small></span></a>
+  <div class="nav-cap"><span>Оглавление</span><button class="icon" data-menu aria-label="Свернуть меню">@@panel@@</button></div>
+  <nav>@@NAV@@</nav>
+  <div class="side-foot"><span>Прогресс чтения</span><output id="percentage">0%</output><progress id="progress" max="100" value="0" aria-label="Прогресс чтения"></progress></div>
+</aside>
+<button id="shade" hidden aria-label="Закрыть оглавление"></button>
+<div class="workspace">
+  <header class="toolbar">
+    <button class="icon menu-toggle" data-menu aria-label="Открыть оглавление">@@panel@@</button>
+    <div class="crumb"><a href="#title">Устав</a>@@chevron@@<span id="current-tab">@@FIRST@@</span></div>
+    <div class="actions">
+      <button id="open-search" class="search-button" aria-label="Поиск по уставу">@@search@@<span>Поиск по уставу</span><kbd>Ctrl K</kbd></button>
+      <button class="icon" id="theme" aria-label="Сменить тему">@@sun@@@@moon@@</button>
+      <a class="icon original" href="@@URL@@" aria-label="Открыть оригинал в Google Docs" title="Оригинал в Google Docs">@@external@@</a>
+    </div>
+    <div class="top-progress"></div>
+  </header>
+  <main id="reader" tabindex="-1">@@CONTENT@@</main>
+</div>
+<button class="up icon" hidden id="up" aria-label="В начало страницы">@@up@@</button>
+<div id="toast" role="status"></div>
+<dialog id="search-dialog" aria-label="Поиск по уставу">
+  <div class="search-head">@@search@@<input id="query" type="search" autocomplete="off" placeholder="Найти слово, фразу или пункт" aria-label="Искать в тексте устава"><button id="close-search" class="icon" aria-label="Закрыть поиск">@@close@@</button></div>
+  <div id="search-summary" role="status"></div>
+  <div id="results"></div>
+</dialog>
+</body></html>

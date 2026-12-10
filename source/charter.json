@@ -1,0 +1,2062 @@
+{
+  "title": "Общий устав E.F.B.",
+  "url": "https://docs.google.com/document/d/1Rz4zT3_l05-LMcZJNnnPJF8CJAfdXKsheKaiElKdVSM/edit",
+  "tabs": [
+    {
+      "id": "title",
+      "title": "Титульный лист устава",
+      "header": [
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "expeditionary Force “Bennu”",
+              "color": "434343"
+            },
+            {
+              "text": "     "
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              [
+                {
+                  "type": "text",
+                  "runs": [
+                    {
+                      "text": "Статус документа: L",
+                      "bold": true
+                    }
+                  ]
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "runs": [
+                    {
+                      "text": "Конфиденциально",
+                      "bold": true,
+                      "background": "ff9900"
+                    }
+                  ]
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "runs": [
+                    {
+                      "text": "Написано: 23.10.2026",
+                      "bold": true
+                    }
+                  ]
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "type": "rule"
+        }
+      ],
+      "alternateHeader": [
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Expeditionary Force “Bennu”",
+              "bold": true
+            },
+            {
+              "text": ""
+            }
+          ]
+        }
+      ],
+      "footer": [
+        {
+          "type": "rule"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Титульный лист",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Expeditionary Force “Bennu”",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "alternateFooter": [
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Expeditionary Force “Bennu”",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "pageNumber"
+        }
+      ],
+      "body": [
+        {
+          "type": "image",
+          "file": "bennu.png",
+          "layout": "WRAP_TEXT"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "«незнание устава не освобождает от ответственности»",
+              "bold": true,
+              "color": "cc0000"
+            }
+          ],
+          "id": "title-p-1"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "<Содержание>",
+              "bold": true
+            }
+          ],
+          "id": "title-p-2"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              [
+                {
+                  "type": "text",
+                  "runs": [
+                    {
+                      "text": "▶ Раздел 1 «Введение»",
+                      "bold": true
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "runs": [
+                    {
+                      "text": "⨠ Раздел 1.1 «Общие правила»",
+                      "bold": true
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "type": "text",
+                  "runs": [
+                    {
+                      "text": "▶ Раздел 2 «Основные отделы»",
+                      "bold": true
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "runs": [
+                    {
+                      "text": "⨠ Раздел 2.1 «Спец отдел»",
+                      "bold": true
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "type": "text",
+                  "runs": [
+                    {
+                      "text": "▶ Раздел 3 «Иерархия»",
+                      "bold": true
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "runs": [
+                    {
+                      "text": "⨠ Раздел 3.1 «Звания»",
+                      "bold": true
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "type": "text",
+                  "runs": [
+                    {
+                      "text": "▶ Раздел 4 «Отпуска»",
+                      "bold": true
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "runs": [
+                    {
+                      "text": "⨠ Раздел 4.1 «Наказания»",
+                      "bold": true
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "type": "text",
+                  "runs": [
+                    {
+                      "text": "▶ Раздел 5 «Дискорд правила»",
+                      "bold": true
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "runs": [
+                    {
+                      "text": "⨠ Раздел 5.1 «Игровые правила»",
+                      "bold": true
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "type": "text",
+                  "runs": [
+                    {
+                      "text": "▶ Раздел 6 «Дополнительная информация»",
+                      "bold": true
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "type": "text",
+                  "runs": [
+                    {
+                      "text": "▶ Раздел 7 «Лор»",
+                      "bold": true
+                    }
+                  ]
+                }
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "introduction",
+      "title": "Введение и общие правила",
+      "header": [
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "expeditionary Force “Bennu”",
+              "color": "434343"
+            },
+            {
+              "text": "       "
+            }
+          ]
+        }
+      ],
+      "footer": [
+        {
+          "type": "rule"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Введение и общие правила",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Expeditionary Force “Bennu”",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "body": [
+        {
+          "type": "heading",
+          "runs": [
+            {
+              "text": "Введение"
+            }
+          ],
+          "level": 1,
+          "marker": "1.",
+          "id": "section-1"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "E.F.B",
+              "bold": true
+            },
+            {
+              "text": " - Структура, целями которой является:"
+            }
+          ],
+          "id": "section-1-p-1"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": " Изучение аномалий."
+            }
+          ],
+          "marker": "1.",
+          "id": "section-1-item-1"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": " Защита собственных интересов."
+            }
+          ],
+          "marker": "2.",
+          "id": "section-1-item-2"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": " Шпионаж внутри комплекса “Eva inc”."
+            }
+          ],
+          "marker": "3.",
+          "id": "section-1-item-3"
+        },
+        {
+          "type": "image",
+          "file": "bennu.png",
+          "layout": "BEHIND_TEXT"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Структура делится на 4 отдела:"
+            }
+          ],
+          "id": "section-1-p-2"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Research & Development(R&D) ",
+              "bold": true
+            },
+            {
+              "text": "- Отдел изучений и разработок. В задачи отдела входит изучение аномалий и разработка из них(и не только) инструментария."
+            }
+          ],
+          "marker": "1.",
+          "id": "section-1-item-1-2"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "[Military Protection Force] “Valley of the Kings” ",
+              "bold": true
+            },
+            {
+              "text": "- Отдел физического вмешательства и охраны. Отдел занимается защитой сотрудников и защитой интересов фракции."
+            }
+          ],
+          "marker": "2.",
+          "id": "section-1-item-2-2"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": " 3",
+              "bold": true
+            },
+            {
+              "text": ".   "
+            },
+            {
+              "text": "[Abnormal Quarantine Squad](AQS)",
+              "bold": true
+            },
+            {
+              "text": "- Отдел контроля аномалий и предотвращений побега и поставкой на содержания аномальных объектов, а также внедрением протоколов безопасности."
+            }
+          ],
+          "id": "section-1-item-3-2"
+        },
+        {
+          "type": "heading",
+          "runs": [
+            {
+              "text": "1.1 Общие Правила"
+            }
+          ],
+          "level": 1,
+          "id": "section-1-1"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Каждый боец должен ознакомится с уставом."
+            }
+          ],
+          "marker": "1.",
+          "id": "section-1-1-item-1"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Каждый боец обязан слушаться вышестоящих членов по иерархии."
+            }
+          ],
+          "marker": "2.",
+          "id": "section-1-1-item-2"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Каждый боец должен ознакомится с уставом своего отряда."
+            }
+          ],
+          "marker": "3.",
+          "id": "section-1-1-item-3"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Каждый боец должен вести себя адекватно в любой ситуации."
+            }
+          ],
+          "marker": "4.",
+          "id": "section-1-1-item-4"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Каждый боец обязан соблюдать субординацию."
+            }
+          ],
+          "marker": "5.",
+          "id": "section-1-1-item-5"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Запрещено убивать расходный материал если они не являются подвергнутыми аномальными воздействиям и не проявляют агрессию/пытаются сбежать."
+            }
+          ],
+          "marker": "6.",
+          "id": "section-1-1-item-6"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Каждый боец обязан выполнять все поставленные приказы вышестоящих, даже если они вызывают сомнения."
+            }
+          ],
+          "marker": "7.",
+          "id": "section-1-1-item-7"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Запрещено употреблять алкоголь и наркотические вещества на рабочем месте."
+            }
+          ],
+          "marker": "8.",
+          "id": "section-1-1-item-8"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Запрещено брать какие либо взятки."
+            }
+          ],
+          "marker": "9.",
+          "id": "section-1-1-item-9"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Каждый боец обязан следовать дисциплинарному кодексу и другим правилам Eva Inc."
+            }
+          ],
+          "marker": "10.",
+          "id": "section-1-1-item-10"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Каждый боец должен находится на сервере специализированных каналах корпорации Eva Inc. и других для связи."
+            }
+          ],
+          "marker": "11.",
+          "id": "section-1-1-item-11"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Запрещен выход за пределы базы без экипировки."
+            }
+          ],
+          "marker": "12.",
+          "id": "section-1-1-item-12"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Запрещен слив информации фракции."
+            }
+          ],
+          "marker": "13.",
+          "id": "section-1-1-item-13"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Запрещены мульти отделы. Человек не может быть в 2 отделах сразу. Если человека заметят что он в 2 отделах сразу то он и руководство двух отделов получат пизды. Исключение: Спец отделы. Это правило касается с ЛРС до Офицеров. [НОВОЕ]"
+            }
+          ],
+          "marker": "14.",
+          "id": "section-1-1-item-14"
+        }
+      ]
+    },
+    {
+      "id": "departments",
+      "title": "Основные Отделы и спец отдел",
+      "header": [
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "expeditionary Force “Bennu”",
+              "color": "434343"
+            },
+            {
+              "text": "       "
+            }
+          ]
+        }
+      ],
+      "footer": [
+        {
+          "type": "rule"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Основные Отделы и спец отдел",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Expeditionary Force “Bennu”",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "body": [
+        {
+          "type": "heading",
+          "runs": [
+            {
+              "text": "2. Основные Отделы"
+            }
+          ],
+          "level": 1,
+          "id": "section-2"
+        },
+        {
+          "type": "heading",
+          "runs": [
+            {
+              "text": "Research & Development(R&D)"
+            }
+          ],
+          "level": 2,
+          "id": "departments-sub-1"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Отдел исследования и разработок. В задачи отдела входит:"
+            }
+          ],
+          "id": "departments-sub-1-p-1"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Исследование аномалий."
+            }
+          ],
+          "marker": "1.",
+          "id": "departments-sub-1-item-1"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Проведение тестов над аномалий."
+            }
+          ],
+          "marker": "2.",
+          "id": "departments-sub-1-item-2"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Разработка технологий."
+            }
+          ],
+          "marker": "3.",
+          "id": "departments-sub-1-item-3"
+        },
+        {
+          "type": "image",
+          "file": "bennu.png",
+          "layout": "BEHIND_TEXT"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Проведение выездных исследовательских мероприятий."
+            }
+          ],
+          "marker": "4.",
+          "id": "departments-sub-1-item-4"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Техническое обеспечение фракции."
+            }
+          ],
+          "marker": "5.",
+          "id": "departments-sub-1-item-5"
+        },
+        {
+          "type": "heading",
+          "runs": [
+            {
+              "text": "[Military Protection Force] “Valley of the Kings”"
+            }
+          ],
+          "level": 2,
+          "id": "departments-sub-2"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Отдел физического вмешательства. В задачи отдела входит:"
+            }
+          ],
+          "id": "departments-sub-2-p-1"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Защита сотрудников."
+            }
+          ],
+          "marker": "1.",
+          "id": "departments-sub-2-item-1"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Сопровождение высокопоставленных лиц."
+            }
+          ],
+          "marker": "2.",
+          "id": "departments-sub-2-item-2"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Защита интересов фракции."
+            }
+          ],
+          "marker": "3.",
+          "id": "departments-sub-2-item-3"
+        },
+        {
+          "type": "heading",
+          "runs": [
+            {
+              "text": "[Abnormal Quarantine Squad](AQS)"
+            }
+          ],
+          "level": 2,
+          "id": "departments-sub-3"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Отдел контроля аномалий, а также подавлением аномальных побегов. В задачи отдела входит:"
+            }
+          ],
+          "id": "departments-sub-3-p-1"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "  1.  Захват и контроль аномалий при их побеге."
+            }
+          ],
+          "id": "departments-sub-3-item-1"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "  2.  Разработка и внедрение мер предосторожности для исключения чрезвычайных происшествий внутри комплекса. "
+            }
+          ],
+          "id": "departments-sub-3-item-2"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "  3.  Охрана во время тестов."
+            }
+          ],
+          "id": "departments-sub-3-item-3"
+        },
+        {
+          "type": "heading",
+          "runs": [
+            {
+              "text": "2.1 Спец Отдел"
+            }
+          ],
+          "level": 1,
+          "id": "section-2-1"
+        },
+        {
+          "type": "heading",
+          "runs": [
+            {
+              "text": "[VECTOR]"
+            }
+          ],
+          "level": 2,
+          "id": "departments-sub-4"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Спец отдел использующие секретные разработки группы."
+            }
+          ],
+          "id": "departments-sub-4-p-1"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "А также [ДАННЫЕ УДАЛЕНЫ]..."
+            }
+          ],
+          "id": "departments-sub-4-p-2"
+        },
+        {
+          "type": "heading",
+          "runs": [
+            {
+              "text": "[Elite Special Forces](ESF)"
+            }
+          ],
+          "level": 2,
+          "id": "departments-sub-5"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Элитный спец отдел участвующий в каптах, а также занимающийся сопровождением высшего состава фракции."
+            }
+          ],
+          "id": "departments-sub-5-p-1"
+        }
+      ]
+    },
+    {
+      "id": "hierarchy",
+      "title": "Иерархия и звания",
+      "header": [
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "expeditionary Force “Bennu”",
+              "color": "434343"
+            },
+            {
+              "text": "       "
+            }
+          ]
+        }
+      ],
+      "footer": [
+        {
+          "type": "rule"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Иерархия и звания",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Expeditionary Force “Bennu”",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "body": [
+        {
+          "type": "heading",
+          "runs": [
+            {
+              "text": "3. Иерархия"
+            }
+          ],
+          "level": 1,
+          "id": "section-3"
+        },
+        {
+          "type": "image",
+          "file": "hierarchy.png",
+          "layout": "WRAP_TEXT"
+        },
+        {
+          "type": "heading",
+          "runs": [
+            {
+              "text": "3.1 Звания"
+            }
+          ],
+          "level": 1,
+          "id": "section-3-1"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              [
+                {
+                  "type": "text",
+                  "runs": [
+                    {
+                      "text": "Наименование",
+                      "bold": true
+                    }
+                  ]
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "runs": [
+                    {
+                      "text": "Описание",
+                      "bold": true
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "type": "text",
+                  "runs": [
+                    {
+                      "text": "Глава Отдела"
+                    }
+                  ]
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "runs": [
+                    {
+                      "text": "Глава отдела. Самое старшее лицо отдела"
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "type": "text",
+                  "runs": [
+                    {
+                      "text": "Зам.Главы Отдела"
+                    }
+                  ]
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "runs": [
+                    {
+                      "text": "Заместитель Главы отдела."
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "type": "text",
+                  "runs": [
+                    {
+                      "text": "Офицер Отдела"
+                    }
+                  ]
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "runs": [
+                    {
+                      "text": "Младший руководитель отдела. Первое руководство."
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "type": "text",
+                  "runs": [
+                    {
+                      "text": "Майор"
+                    }
+                  ]
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "runs": [
+                    {
+                      "text": "Самое высокое звание Мл.Офицерского Состава"
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "type": "text",
+                  "runs": [
+                    {
+                      "text": "Капрал"
+                    }
+                  ]
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "runs": [
+                    {
+                      "text": "Основной сотрудник Мл.Офицерского Состава"
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "type": "text",
+                  "runs": [
+                    {
+                      "text": "Сержант 1го Класса"
+                    }
+                  ]
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "runs": [
+                    {
+                      "text": "Младший сотрудник Мл.Офицерского Состава."
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "type": "text",
+                  "runs": [
+                    {
+                      "text": "Сержант"
+                    }
+                  ]
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "runs": [
+                    {
+                      "text": "Самое высокое звание Переходно-Рядового Состава"
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "type": "text",
+                  "runs": [
+                    {
+                      "text": "Мл.Сержант"
+                    }
+                  ]
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "runs": [
+                    {
+                      "text": "Доп.Сотрудник Переходно-Рядового Состава.в"
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "type": "text",
+                  "runs": [
+                    {
+                      "text": "Ефрейтор"
+                    }
+                  ]
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "runs": [
+                    {
+                      "text": "Самое высокое звание Рядового Состава."
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "type": "text",
+                  "runs": [
+                    {
+                      "text": "Рядовой"
+                    }
+                  ]
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "runs": [
+                    {
+                      "text": "Младший сотрудник рядового Состава."
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "type": "text",
+                  "runs": [
+                    {
+                      "text": "Курсант"
+                    }
+                  ]
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "runs": [
+                    {
+                      "text": "Самое высокое звание Кадетского Корпуса"
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "type": "text",
+                  "runs": [
+                    {
+                      "text": "Кадет"
+                    }
+                  ]
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "runs": [
+                    {
+                      "text": "Самый младший сотрудник отдела."
+                    }
+                  ]
+                }
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "leave",
+      "title": "отпуска и наказания",
+      "header": [
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "expeditionary Force “Bennu”",
+              "color": "434343"
+            },
+            {
+              "text": "       "
+            }
+          ]
+        }
+      ],
+      "footer": [
+        {
+          "type": "rule"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Отпуска и наказания",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Expeditionary Force “Bennu”",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "body": [
+        {
+          "type": "heading",
+          "runs": [
+            {
+              "text": "4. отпуск"
+            }
+          ],
+          "level": 1,
+          "id": "section-4"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "1. Впервые 2 недели во фракции, отпуск можно брать максимум на 1 месяц. (после уже можно до 3 месяцев)"
+            }
+          ],
+          "id": "section-4-item-1"
+        },
+        {
+          "type": "image",
+          "file": "bennu.png",
+          "layout": "BEHIND_TEXT"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "2. Если вы взяли отпуск от 2 до 3 месяцев, то после отпуска вы снова попадете в "
+            },
+            {
+              "text": "кадетский корпус",
+              "bold": true
+            },
+            {
+              "text": " для проверки на ПВП или РП составляющую (зависит от того где вы состоите) и уставы (общий и отдела)."
+            }
+          ],
+          "id": "section-4-item-2"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "3. Максимум в месяц можно взять "
+            },
+            {
+              "text": "3 отпуска",
+              "bold": true
+            },
+            {
+              "text": ". Исключение: Серьезные семейные обстоятельства которые будут описаны ниже."
+            }
+          ],
+          "id": "section-4-item-3"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "4. После снятия отпуска ваше кд на отпуск "
+            },
+            {
+              "text": "1 неделя.",
+              "bold": true
+            }
+          ],
+          "id": "section-4-item-4"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "5. Во время отпуска "
+            },
+            {
+              "text": "запрещено",
+              "bold": true
+            },
+            {
+              "text": " заходить за роль фракции. Если же вас заметят заметят в игре за роль фракции, вам выдадут "
+            },
+            {
+              "text": "выговор",
+              "bold": true
+            },
+            {
+              "text": " и "
+            },
+            {
+              "text": "снимут",
+              "bold": true
+            },
+            {
+              "text": " отпуск."
+            }
+          ],
+          "id": "section-4-item-5"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "6. Отпуск каждый сотрудник фракции может снять "
+            },
+            {
+              "text": "досрочно",
+              "bold": true
+            },
+            {
+              "text": " по желанию. Исключения: Если вы взяли в первый же день (Кд на досрочное снятие 3 дня)."
+            }
+          ],
+          "id": "section-4-item-6"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "7. Минимальный размер отпуска "
+            },
+            {
+              "text": "3 дня",
+              "bold": true
+            },
+            {
+              "text": ". Исключение: На 1-2 дня уезжаете по делам (остальное будет описано ниже)."
+            }
+          ],
+          "id": "section-4-item-7"
+        },
+        {
+          "type": "heading",
+          "runs": [
+            {
+              "text": "4.1 Наказания"
+            }
+          ],
+          "level": 1,
+          "id": "section-4-1"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "1. есть 3 вида наказаний: "
+            },
+            {
+              "text": "Устный выговор ↦ выговор ↦ Страйк",
+              "bold": true
+            },
+            {
+              "text": "."
+            }
+          ],
+          "id": "section-4-1-item-1"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "2. При получения "
+            },
+            {
+              "text": "3 выговоров, ",
+              "bold": true
+            },
+            {
+              "text": "они переводятся в "
+            },
+            {
+              "text": "1 страйк.",
+              "bold": true
+            },
+            {
+              "text": " При получении "
+            },
+            {
+              "text": "3 страйков",
+              "bold": true
+            },
+            {
+              "text": ", вы вылетаете из фракции. "
+            }
+          ],
+          "id": "section-4-1-item-2"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "3. Устные выговоры даются за "
+            },
+            {
+              "text": "мелкое нарушение",
+              "bold": true
+            },
+            {
+              "text": ". (Выдавать ли устный решают от зам лидера отдела до лидера фракции). "
+            }
+          ],
+          "id": "section-4-1-item-3"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "4. устных выговоров можно получить 2, на 3 они переходят уже в обычный выговор."
+            }
+          ],
+          "id": "section-4-1-item-4"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "5. выговоры снимаются сами по себе в "
+            },
+            {
+              "text": "течении месяца",
+              "bold": true
+            },
+            {
+              "text": " (30 дней). Страйки же можно "
+            },
+            {
+              "text": "отработать",
+              "bold": true
+            },
+            {
+              "text": ", стандартная отработка для каждого отдела это "
+            },
+            {
+              "text": "наиграть 4 часа",
+              "bold": true
+            },
+            {
+              "text": " (Не засчитывается в норму)."
+            }
+          ],
+          "id": "section-4-1-item-5"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "("
+            },
+            {
+              "text": "Наказания можно поменять названия).",
+              "bold": true
+            }
+          ],
+          "id": "section-4-1-p-1"
+        }
+      ]
+    },
+    {
+      "id": "rules",
+      "title": "Дискорд и игровые правила",
+      "header": [
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "expeditionary Force “Bennu”",
+              "color": "434343"
+            },
+            {
+              "text": "       "
+            }
+          ]
+        }
+      ],
+      "footer": [
+        {
+          "type": "rule"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Дискорд и игровые правила",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Expeditionary Force “Bennu”",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "body": [
+        {
+          "type": "heading",
+          "runs": [
+            {
+              "text": "5. Дискорд правила"
+            }
+          ],
+          "level": 1,
+          "id": "section-5"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Запрещено NSFW, шок-контект, порнография и т.п"
+            }
+          ],
+          "marker": "1.",
+          "id": "section-5-item-1"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Спам и оффтоп в официальных каналах фракции запрещены."
+            }
+          ],
+          "marker": "2.",
+          "id": "section-5-item-2"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Запрещена дискриминация, буллинг и т.п."
+            }
+          ],
+          "marker": "3.",
+          "id": "section-5-item-3"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "В голосовых каналах запрещено использовать резкие, слишком громкие и подобные им звуки вне зависимости от источника."
+            }
+          ],
+          "marker": "4.",
+          "id": "section-5-item-4"
+        },
+        {
+          "type": "image",
+          "file": "bennu.png",
+          "layout": "BEHIND_TEXT"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Каждый агент обязан вести себя адекватно."
+            }
+          ],
+          "marker": "5.",
+          "id": "section-5-item-5"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Каждый агент обязан соблюдать субординацию."
+            }
+          ],
+          "marker": "6.",
+          "id": "section-5-item-6"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Использование каналов не по их назначению запрещено."
+            }
+          ],
+          "marker": "7.",
+          "id": "section-5-item-7"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Запрещено нарушать любые Discrod-правила проекта “Eva Inc.”."
+            }
+          ],
+          "marker": "8.",
+          "id": "section-5-item-8"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Запрещено распространение ложной информации."
+            }
+          ],
+          "marker": "9.",
+          "id": "section-5-item-9"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Запрещено превышение своих полномочий."
+            }
+          ],
+          "marker": "10.",
+          "id": "section-5-item-10"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Запрещена выдача себя за другого человека."
+            }
+          ],
+          "marker": "11.",
+          "id": "section-5-item-11"
+        },
+        {
+          "type": "heading",
+          "runs": [
+            {
+              "text": "5.1 Игровые правила"
+            }
+          ],
+          "level": 1,
+          "id": "section-5-1"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "1.  Запрещен абуз/баг абуз детейном (пихать людей сквозь стены и всячески использовать баги)."
+            }
+          ],
+          "id": "section-5-1-item-1"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "2.  Запрещено нарушать любые правила находящиеся на дискорд сервере “Ева инк” На канале “Игровые правила”."
+            }
+          ],
+          "id": "section-5-1-item-2"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "3.  Запуск рейда разрешён от 5 человек и больше."
+            }
+          ],
+          "id": "section-5-1-item-3"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "4.  Запрещено кидать осколочные гранаты в нашем комплексе (во время рейда на наш комплекс можно кидать гранаты)."
+            }
+          ],
+          "id": "section-5-1-item-4"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "5.  В маскировке запрещено убивать в толпе как либо (толпа от 4-5 человек)."
+            }
+          ],
+          "id": "section-5-1-item-5"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "6.  Если вас поймали будучи шпионом/В маскировке, то пройдите на рп допрос и не срывайте его. Не пытайтесь выкрутиться или как либо ещё его предотвратить. (Самоубийства запрещены)"
+            }
+          ],
+          "id": "section-5-1-item-6"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "7. при закрытом КПП (не во время рейда), Как то пытаться выйти за пределы комплекса запрещено."
+            }
+          ],
+          "id": "section-5-1-item-7"
+        }
+      ]
+    },
+    {
+      "id": "additional",
+      "title": "Доп. информация",
+      "header": [
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "expeditionary Force “Bennu”",
+              "color": "434343"
+            },
+            {
+              "text": "       "
+            }
+          ]
+        }
+      ],
+      "footer": [
+        {
+          "type": "rule"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Дополнительная информация",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Expeditionary Force “Bennu”",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "body": [
+        {
+          "type": "heading",
+          "runs": [
+            {
+              "text": "6. Дополнительная информация"
+            }
+          ],
+          "level": 1,
+          "id": "section-6"
+        },
+        {
+          "type": "image",
+          "file": "bennu.png",
+          "layout": "BEHIND_TEXT"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "1.  Использование аномалий которые находяться в средней зоне и тяжёлой зоне за пределами данных зон или сектора аномалий запрещено (не распространяется на аномалии с лёгкой зоны)."
+            }
+          ],
+          "id": "section-6-item-1"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "2. исследование аномалий из тяжёлой зоны содержания должны согласовываться с офицерским составом отдела R&D."
+            }
+          ],
+          "id": "section-6-item-2"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "3. сотрудникам R&D и S-7 запрещено заходить в тяжёлую зону содержания без сопутствующего сопровождения в лице сотрудников M.P.F. или A.Q.S."
+            }
+          ],
+          "id": "section-6-item-3"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "4. Аномальные опыты с участием “Подопытных” Должны происходить строго под надзором обеих сторон в виде “Сопровождения” и “Исследователя”. "
+            }
+          ],
+          "id": "section-6-item-4"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "5. S-7 без весомой причины не имеют право заходить в сектор аномалий. (Причины описаны в их уставе)"
+            }
+          ],
+          "id": "section-6-item-5"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "6. "
+            }
+          ],
+          "id": "section-6-item-6"
+        }
+      ]
+    },
+    {
+      "id": "lore",
+      "title": "Лор",
+      "header": [
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "expeditionary Force “Bennu”",
+              "color": "434343"
+            },
+            {
+              "text": "       "
+            }
+          ]
+        }
+      ],
+      "footer": [
+        {
+          "type": "rule"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Лор",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Expeditionary Force “Bennu”",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "body": [
+        {
+          "type": "heading",
+          "runs": [
+            {
+              "text": "7. Лор"
+            }
+          ],
+          "level": 1,
+          "id": "section-7"
+        },
+        {
+          "type": "image",
+          "file": "bennu.png",
+          "layout": "BEHIND_TEXT"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Ссылка на документ "
+            },
+            {
+              "text": "Лор E.F.B.",
+              "link": "https://docs.google.com/document/u/0/d/1daxc2bBVpPA97PdiH4Za1UWePdx4xTQ3Ctf9NvdEy6A/edit"
+            }
+          ],
+          "id": "section-7-p-1"
+        }
+      ]
+    },
+    {
+      "id": "signature",
+      "title": "Подпись лидера",
+      "header": [
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "expeditionary Force “Bennu”",
+              "color": "434343"
+            },
+            {
+              "text": "       "
+            }
+          ]
+        }
+      ],
+      "footer": [
+        {
+          "type": "rule"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Лор",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Expeditionary Force “Bennu”",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "body": [
+        {
+          "type": "image",
+          "file": "bennu.png",
+          "layout": "BEHIND_TEXT"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "На данной странице общий устав E.F.B заканчивается."
+            }
+          ],
+          "id": "signature-p-1"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Дальше вам следует просмотреть уставы своих отделов чтобы не было"
+            }
+          ],
+          "id": "signature-p-2"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "непонятных ситуаций. Удачной службы боец!"
+            }
+          ],
+          "id": "signature-p-3"
+        },
+        {
+          "type": "image",
+          "file": "seal.png",
+          "layout": "IN_FRONT_OF_TEXT"
+        },
+        {
+          "type": "image",
+          "file": "signature.png",
+          "layout": "IN_FRONT_OF_TEXT"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Подпись лидера:"
+            }
+          ],
+          "id": "signature-p-4"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "—————————————————————————"
+            }
+          ],
+          "id": "signature-p-5"
+        }
+      ]
+    }
+  ]
+}
