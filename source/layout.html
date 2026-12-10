@@ -6,15 +6,14 @@
   <meta name="color-scheme" content="light dark">
   <title>@@TITLE@@</title>
   <link rel="icon" href="./assets/bennu.png">
-  <link rel="stylesheet" href="./style.css">
-  <script src="./theme.js"></script>
+  <link rel="stylesheet" href="./style.css?v=@@ASSET_VERSION@@">
+  <script src="./theme.js?v=@@ASSET_VERSION@@"></script>
   <script src="./reader.js" defer></script>
 </head>
 <body>
 @@SYMBOLS@@
 <a class="skip" href="#reader">К тексту устава</a>
 <aside id="sidebar" aria-label="Оглавление устава">
-  <a class="brand" href="#title"><img src="./assets/bennu.png" width="48" height="48" alt=""><span><b>E.F.B.</b><small>Expeditionary Force “Bennu”</small></span></a>
   <div class="nav-cap"><span>Оглавление</span><button class="icon" data-menu aria-label="Свернуть меню">@@panel@@</button></div>
   <nav>@@NAV@@</nav>
   <div class="side-foot"><span>Прогресс чтения</span><output id="percentage">0%</output><progress id="progress" max="100" value="0" aria-label="Прогресс чтения"></progress></div>
@@ -22,6 +21,7 @@
 <button id="shade" hidden aria-label="Закрыть оглавление"></button>
 <div class="workspace">
   <header class="toolbar">
+  <a class="brand" href="#title"><img src="./assets/bennu.png" width="48" height="48" alt=""><span><b>E.F.B.</b><small>Expeditionary Force “Bennu”</small></span></a>
     <button class="icon menu-toggle" data-menu aria-label="Открыть оглавление">@@panel@@</button>
     <div class="crumb"><a href="#title">Устав</a>@@chevron@@<span id="current-tab">@@FIRST@@</span></div>
     <div class="actions">

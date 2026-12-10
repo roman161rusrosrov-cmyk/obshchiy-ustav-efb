@@ -1,4 +1,5 @@
 """Render the editable charter as a self-contained, no-runtime-dependency website."""
+import hashlib
 import json
 import re
 from html import escape
@@ -149,6 +150,9 @@ def build():
         nav.append(f'<div class="nav-group"><a class="nav-tab" href="#{key}">{icon(TAB_ICONS[i] if i<len(TAB_ICONS) else "file")}<span>{escape(t["title"])}</span></a>'+('<div class="subnav">'+''.join(links)+'</div>' if links else '')+'</div>')
     symbols='<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">'+''.join(f'<symbol id="i-{k}" viewBox="0 0 24 24"><path d="{v}"/></symbol>' for k,v in ICONS.items())+'</svg>'
     replacements={**{k:icon(k) for k in ICONS},"TITLE":escape(DOC["title"]),"URL":url(DOC["url"]),"NAV":"\n".join(nav),"CONTENT":"\n".join(map(render_page,TABS)),"SYMBOLS":symbols,"FIRST":escape(TABS[0]["title"])}
+    # Refresh browser caches when the visual design changes.
+    skin = b"".join((ROOT/"docs"/name).read_bytes() for name in ("style.css", "theme.js"))
+    replacements["ASSET_VERSION"] = hashlib.sha256(skin).hexdigest()[:12]
     template=(ROOT/"source/layout.html").read_text(encoding="utf-8")
     page=re.sub(r"@@(\w+)@@",lambda m:replacements[m[1]],template)
     (ROOT/"docs/index.html").write_text(page,encoding="utf-8",newline="\n")
